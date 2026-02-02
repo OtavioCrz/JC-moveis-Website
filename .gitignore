@@ -1,0 +1,13 @@
+# Sistema e IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Ambiente (se no futuro usar Node/npm)
+node_modules/
+.env
+.env.local

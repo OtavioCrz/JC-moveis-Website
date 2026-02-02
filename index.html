@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-src https://www.google.com; base-uri 'self'; form-action 'self';">
+    <meta name="description" content="JC Móveis - Marcenaria de alta qualidade em Fortaleza. Móveis planejados, cozinhas, guarda-roupas, racks e mais. 5 estrelas, 25 avaliações no Google. Solicite seu orçamento!">
+    <meta name="keywords" content="móveis planejados, marcenaria, Fortaleza, cozinha planejada, guarda-roupa, rack, móveis sob medida">
+    <meta name="author" content="JC Móveis">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="JC Móveis - Móveis Planejados de Qualidade em Fortaleza">
+    <meta property="og:description" content="Realizamos seu sonho de ter móveis projetados de qualidade com durabilidade incrível. 5 estrelas, 25 avaliações no Google!">
+    <meta property="og:image" content="images/cozinha-planejada.jpg">
+    <meta property="og:url" content="https://jcmoveis.com.br">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="images/Logo-JC.jpg" type="image/jpeg">
+    
+    <title>JC Móveis | Móveis Planejados de Qualidade em Fortaleza</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#fdf8f6',
+                            100: '#f2e8e5',
+                            200: '#eaddd7',
+                            300: '#e0cec7',
+                            400: '#d2bab0',
+                            500: '#a0522d',
+                            600: '#8b4513',
+                            700: '#cd853f',
+                            800: '#800000',
+                            900: '#654321',
+                        },
+                        wood: {
+                            light: '#d4a574',
+                            DEFAULT: '#8b6914',
+                            dark: '#5c4033',
+                        },
+                        accent: {
+                            orange: '#ff6b35',
+                            green: '#2d5016',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="font-sans text-gray-800 antialiased">
+    <a href="#inicio" class="skip-link">Pular para o conteúdo</a>
+    
+    <!-- Top Bar -->
+    <div class="bg-wood-dark text-white py-2 px-4">
+        <div class="container mx-auto flex justify-between items-center text-sm">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-star text-yellow-400"></i>
+                    <span class="font-semibold">5.0, 25 avaliações no Google</span>
+                </span>
+                <span class="hidden md:flex items-center gap-2">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Fortaleza, CE
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:85999135829" class="flex items-center gap-2 hover:text-wood-light transition">
+                    <i class="fas fa-phone"></i>
+                    <span class="hidden sm:inline">(85) 99913-5829</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav id="navbar" class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#inicio" class="flex items-center gap-3">
+                    <img src="images/Logo-JC.jpg" alt="JC Móveis - Início" class="h-12 w-auto object-contain rounded-lg" width="120" height="48">
+                    <div>
+                        <h1 class="font-serif text-2xl font-bold text-wood-dark">JC Móveis</h1>
+                        <p class="text-xs text-gray-500">Marcenaria de Qualidade</p>
+                    </div>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#inicio" class="text-gray-700 hover:text-wood-dark font-medium transition">Início</a>
+                    <a href="#produtos" class="text-gray-700 hover:text-wood-dark font-medium transition">Produtos</a>
+                    <a href="#beneficios" class="text-gray-700 hover:text-wood-dark font-medium transition">Benefícios</a>
+                    <a href="#depoimentos" class="text-gray-700 hover:text-wood-dark font-medium transition">Depoimentos</a>
+                    <a href="#contato" class="text-gray-700 hover:text-wood-dark font-medium transition">Contato</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="#cta-final" class="bg-accent-orange hover:bg-orange-600 text-white px-6 py-3 rounded-full font-semibold transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                        <i class="fas fa-whatsapp mr-2" aria-hidden="true"></i>
+                        Pedir Orçamento
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button type="button" id="mobile-menu-btn" class="lg:hidden text-gray-700 text-2xl" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="lg:hidden hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4 flex flex-col gap-4">
+                <a href="#inicio" class="text-gray-700 hover:text-wood-dark font-medium py-2 border-b">Início</a>
+                <a href="#produtos" class="text-gray-700 hover:text-wood-dark font-medium py-2 border-b">Produtos</a>
+                <a href="#beneficios" class="text-gray-700 hover:text-wood-dark font-medium py-2 border-b">Benefícios</a>
+                <a href="#depoimentos" class="text-gray-700 hover:text-wood-dark font-medium py-2 border-b">Depoimentos</a>
+                <a href="#contato" class="text-gray-700 hover:text-wood-dark font-medium py-2 border-b">Contato</a>
+                <a href="#orcamento" class="bg-accent-orange text-white px-6 py-3 rounded-full font-semibold text-center mt-2">
+                    <i class="fas fa-whatsapp mr-2"></i>
+                    Pedir Orçamento
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-[90vh] flex items-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="images/cozinha-planejada.jpg" alt="Cozinha planejada JC Móveis" class="w-full h-full object-cover" fetchpriority="high">
+            <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30"></div>
+        </div>
+        
+        <!-- Content -->
+        <div class="container mx-auto px-4 relative z-10 py-20">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full mb-6 animate-fade-in-up">
+                    <i class="fas fa-award text-yellow-400"></i>
+                    <span class="text-sm font-medium">5 estrelas, 25 avaliações no Google</span>
+                </div>
+                
+                <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 animate-fade-in-up" style="animation-delay: 0.1s;">
+                    Móveis Planejados que <span class="text-wood-light">Realizam Sonhos</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-gray-200 mb-8 animate-fade-in-up" style="animation-delay: 0.2s;">
+                    Há anos transformando casas em lares com móveis de qualidade, durabilidade e design exclusivo. 
+                    Solicite seu orçamento gratuito agora mesmo!
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 animate-fade-in-up" style="animation-delay: 0.3s;">
+                    <a href="https://wa.me/5585999135829?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20móveis%20planejados." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp text-2xl" aria-hidden="true"></i>
+                        Falar no WhatsApp
+                    </a>
+                    <a href="#produtos" 
+                       class="bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white border-2 border-white/30 px-8 py-4 rounded-full font-bold text-lg transition flex items-center justify-center gap-3">
+                        <i class="fas fa-images"></i>
+                        Ver Produtos
+                    </a>
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="flex flex-wrap gap-6 mt-10 animate-fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="flex items-center gap-2 text-white/80">
+                        <i class="fas fa-check-circle text-green-400"></i>
+                        <span class="text-sm">Qualidade Garantida</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-white/80">
+                        <i class="fas fa-truck text-green-400"></i>
+                        <span class="text-sm">Entrega em Fortaleza</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-white/80">
+                        <i class="fas fa-tools text-green-400"></i>
+                        <span class="text-sm">Montagem Inclusa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-float">
+            <a href="#produtos" class="text-white/60 hover:text-white transition">
+                <i class="fas fa-chevron-down text-3xl"></i>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="bg-wood-dark py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="reveal">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">25</div>
+                    <div class="text-wood-light">Avaliações Google</div>
+                </div>
+                <div class="reveal">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">15+</div>
+                    <div class="text-wood-light">Anos de Experiência</div>
+                </div>
+                <div class="reveal">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">3.000+</div>
+                    <div class="text-wood-light">Projetos Entregues</div>
+                </div>
+                <div class="reveal">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">100%</div>
+                    <div class="text-wood-light">Satisfação</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Products Section -->
+    <section id="produtos" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-wood-dark/10 text-wood-dark px-4 py-2 rounded-full text-sm font-semibold mb-4">Nossos Produtos</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Móveis que Transformam seu Espaço
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                    Cada peça é cuidadosamente projetada e executada com materiais de alta qualidade 
+                    para garantir durabilidade e beleza.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="relative overflow-hidden">
+                        <img src="images/mesa-retangular.jpg" alt="Mesa Retangular" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-accent-orange text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Mais Vendido
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Mesa Retangular</h3>
+                        <p class="text-gray-600 mb-4">Mesa em madeira maciça com acabamento premium. Perfeita para reunir a família.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-wood-dark font-bold text-lg">Sob Consulta</span>
+                            <a href="https://wa.me/5585999135829?text=Olá!%20Tenho%20interesse%20na%20Mesa%20Retangular." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="bg-wood-dark hover:bg-wood-dark/90 text-white px-4 py-2 rounded-full text-sm font-semibold transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Consultar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="relative overflow-hidden">
+                        <img src="images/rack-industrial.jpg" alt="Rack Industrial" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Novidade
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Rack Industrial</h3>
+                        <p class="text-gray-600 mb-4">Design moderno com base de metalon. Combinação perfeita de madeira e metal.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-wood-dark font-bold text-lg">Sob Consulta</span>
+                            <a href="https://wa.me/5585999135829?text=Olá!%20Tenho%20interesse%20no%20Rack%20Industrial." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="bg-wood-dark hover:bg-wood-dark/90 text-white px-4 py-2 rounded-full text-sm font-semibold transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Consultar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="relative overflow-hidden">
+                        <img src="images/cozinha-planejada.jpg" alt="Cozinha Planejada" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Cozinha Planejada</h3>
+                        <p class="text-gray-600 mb-4">Cozinha completa sob medida. Armários, bancadas e ilha personalizados.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-wood-dark font-bold text-lg">Sob Consulta</span>
+                            <a href="https://wa.me/5585999135829?text=Olá!%20Tenho%20interesse%20em%20Cozinha%20Planejada." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="bg-wood-dark hover:bg-wood-dark/90 text-white px-4 py-2 rounded-full text-sm font-semibold transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Consultar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="relative overflow-hidden">
+                        <img src="images/guarda-roupa.jpg" alt="Guarda-Roupa Embutido" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Guarda-Roupa Embutido</h3>
+                        <p class="text-gray-600 mb-4">Máximo aproveitamento de espaço com design elegante e funcional.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-wood-dark font-bold text-lg">Sob Consulta</span>
+                            <a href="https://wa.me/5585999135829?text=Olá!%20Tenho%20interesse%20em%20Guarda-Roupa%20Embutido." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="bg-wood-dark hover:bg-wood-dark/90 text-white px-4 py-2 rounded-full text-sm font-semibold transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Consultar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="relative overflow-hidden">
+                        <img src="images/home-office.jpg" alt="Home Office" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Home Office</h3>
+                        <p class="text-gray-600 mb-4">Escritório em casa com mesa, prateleiras e armários planejados.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-wood-dark font-bold text-lg">Sob Consulta</span>
+                            <a href="https://wa.me/5585999135829?text=Olá!%20Tenho%20interesse%20em%20Home%20Office." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="bg-wood-dark hover:bg-wood-dark/90 text-white px-4 py-2 rounded-full text-sm font-semibold transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Consultar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                    <div class="relative overflow-hidden">
+                        <img src="images/banheiro-planejado.jpg" alt="Banheiro Planejado" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Banheiro Planejado</h3>
+                        <p class="text-gray-600 mb-4">Móveis sob medida para banheiro com acabamento resistente à umidade.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-wood-dark font-bold text-lg">Sob Consulta</span>
+                            <a href="https://wa.me/5585999135829?text=Olá!%20Tenho%20interesse%20em%20Banheiro%20Planejado." 
+                               target="_blank" rel="noopener noreferrer"
+                               class="bg-wood-dark hover:bg-wood-dark/90 text-white px-4 py-2 rounded-full text-sm font-semibold transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Consultar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA -->
+            <div class="text-center mt-12">
+                <a href="https://wa.me/5585999135829?text=Olá!%20Gostaria%20de%20ver%20mais%20produtos%20e%20solicitar%20um%20orçamento." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-3 bg-accent-orange hover:bg-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    Ver Mais Produtos no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Benefits Section -->
+    <section id="beneficios" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">Por Que Escolher a JC Móveis</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Qualidade que Você Pode Confiar
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                    Nosso compromisso é entregar móveis que superem suas expectativas em qualidade, 
+                    durabilidade e design.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefit 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 reveal">
+                    <div class="w-16 h-16 bg-wood-dark rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-gem text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Material de Qualidade</h3>
+                    <p class="text-gray-600">Utilizamos apenas madeira selecionada e materiais de primeira linha para garantir a durabilidade dos nossos móveis.</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 reveal">
+                    <div class="w-16 h-16 bg-wood-dark rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-ruler-combined text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Projeto Personalizado</h3>
+                    <p class="text-gray-600">Cada móvel é projetado sob medida para atender suas necessidades e se adequar perfeitamente ao seu espaço.</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 reveal">
+                    <div class="w-16 h-16 bg-wood-dark rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Montagem Profissional</h3>
+                    <p class="text-gray-600">Nossa equipe especializada realiza a montagem com cuidado, deixando tudo limpo e organizado.</p>
+                </div>
+                
+                <!-- Benefit 4 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 reveal">
+                    <div class="w-16 h-16 bg-wood-dark rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Garantia de Fábrica</h3>
+                    <p class="text-gray-600">Todos os nossos produtos possuem garantia. Sua satisfação é nossa prioridade.</p>
+                </div>
+                
+                <!-- Benefit 5 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 reveal">
+                    <div class="w-16 h-16 bg-wood-dark rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-truck text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Entrega em Fortaleza</h3>
+                    <p class="text-gray-600">Realizamos entregas em toda a região metropolitana de Fortaleza com agilidade e segurança.</p>
+                </div>
+                
+                <!-- Benefit 6 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 reveal">
+                    <div class="w-16 h-16 bg-wood-dark rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-hand-holding-usd text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Orçamento Gratuito</h3>
+                    <p class="text-gray-600">Solicite seu orçamento sem compromisso. Atendimento personalizado e preços justos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Process Section -->
+    <section class="py-20 bg-wood-dark">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-white/10 text-white px-4 py-2 rounded-full text-sm font-semibold mb-4">Como Funciona</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+                    Do Projeto à Realização
+                </h2>
+                <p class="text-gray-300 max-w-2xl mx-auto text-lg">
+                    Um processo simples e eficiente para transformar seu sonho em realidade.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative">
+                        <span class="text-3xl font-bold text-wood-dark">1</span>
+                        <div class="hidden lg:block absolute top-1/2 left-full w-full h-0.5 bg-white/30 -translate-y-1/2"></div>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Contato</h3>
+                    <p class="text-gray-300">Entre em contato pelo WhatsApp ou telefone e conte-nos sobre seu projeto.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative">
+                        <span class="text-3xl font-bold text-wood-dark">2</span>
+                        <div class="hidden lg:block absolute top-1/2 left-full w-full h-0.5 bg-white/30 -translate-y-1/2"></div>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Orçamento</h3>
+                    <p class="text-gray-300">Receba um orçamento detalhado e personalizado para seu projeto.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 relative">
+                        <span class="text-3xl font-bold text-wood-dark">3</span>
+                        <div class="hidden lg:block absolute top-1/2 left-full w-full h-0.5 bg-white/30 -translate-y-1/2"></div>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Produção</h3>
+                    <p class="text-gray-300">Nossa equipe inicia a produção com materiais de alta qualidade.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="text-center reveal">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold text-wood-dark">4</span>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Entrega</h3>
+                    <p class="text-gray-300">Entrega e montagem profissional no seu endereço, tudo limpo e organizado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section id="depoimentos" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">Depoimentos</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    O Que Nossos Clientes Dizem
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                    Mais de 5.000 clientes satisfeitos em Fortaleza e região.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg reveal">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"O projeto foi seguido fielmente e a instalação foi realizada por profissionais."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-wood-dark rounded-full flex items-center justify-center text-white font-bold">
+                            MM
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Marcelo Maciel</h4>
+                            <p class="text-sm text-gray-500">Comentários do Google</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg reveal">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"JC faz móveis de qualidade, a equipe de montagem deixa tudo limpo e organizado."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-wood-dark rounded-full flex items-center justify-center text-white font-bold">
+                            HA
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Hugo Acosta</h4>
+                            <p class="text-sm text-gray-500">Comentários do Google</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg reveal">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Fiz o pedido de uma mesa e ficou perfeita."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-wood-dark rounded-full flex items-center justify-center text-white font-bold">
+                            DD
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Daniella Duarte</h4>
+                            <p class="text-sm text-gray-500">Comentários do Google</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Google Reviews CTA -->
+            <div class="text-center mt-12">
+                <a href="https://www.google.com/maps/search/?api=1&query=JC+Móveis+Fortaleza" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-white hover:bg-gray-50 text-gray-800 px-6 py-3 rounded-full font-semibold transition shadow-lg border border-gray-200">
+                    <i class="fab fa-google text-xl" aria-hidden="true"></i>
+                    Ver todas as 25 avaliações no Google
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section id="orcamento" class="py-20 bg-gradient-to-br from-accent-orange to-orange-600 relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-64 h-64 bg-white rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full translate-x-1/3 translate-y-1/3"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                    Pronto para Transformar seu Espaço?
+                </h2>
+                <p class="text-white/90 text-lg md:text-xl mb-8">
+                    Solicite seu orçamento gratuito agora mesmo. Atendimento rápido e personalizado 
+                    para realizar o sonho dos seus móveis planejados.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/5585999135829?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20móveis%20planejados." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp text-2xl" aria-hidden="true"></i>
+                        Falar no WhatsApp
+                    </a>
+                    <a href="tel:85999135829" 
+                       class="bg-white hover:bg-gray-100 text-orange-600 px-8 py-4 rounded-full font-bold text-lg transition shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <i class="fas fa-phone text-xl"></i>
+                        Ligar Agora
+                    </a>
+                </div>
+                
+                <p class="text-white/80 mt-6 text-sm">
+                    <i class="fas fa-clock mr-1"></i>
+                    Atendimento de segunda a sexta, das 8h às 17h30
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contato" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <span class="inline-block bg-wood-dark/10 text-wood-dark px-4 py-2 rounded-full text-sm font-semibold mb-4">Entre em Contato</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        Vamos Realizar seu Projeto
+                    </h2>
+                    <p class="text-gray-600 mb-8 text-lg">
+                        Estamos prontos para atender você e transformar seus sonhos em móveis de qualidade. 
+                        Entre em contato pelos canais abaixo.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-wood-dark rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Endereço</h4>
+                                <p class="text-gray-600">R. Valdetário Mota, 789 - Papicu<br>Fortaleza - CE, 60175-742</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fab fa-whatsapp text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">WhatsApp</h4>
+                                <a href="https://wa.me/5585999135829" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-green-600 transition">(85) 99913-5829</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-wood-dark rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Telefone</h4>
+                                <a href="tel:85999135829" class="text-gray-600 hover:text-wood-dark transition">(85) 99913-5829</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-wood-dark rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Horário de Funcionamento</h4>
+                                <p class="text-gray-600">Segunda a Sexta: 8h às 17h30<br>Sábado: 8h às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Media -->
+                    <div class="mt-8">
+                        <h4 class="font-semibold text-gray-900 mb-4">Siga-nos nas Redes</h4>
+                        <div class="flex gap-4">
+                            <a href="https://instagram.com/moveisjc" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-white hover:scale-110 transition" aria-label="Instagram JC Móveis">
+                                <i class="fab fa-instagram text-xl" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://facebook.com/jcmoveis" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white hover:scale-110 transition" aria-label="Facebook JC Móveis">
+                                <i class="fab fa-facebook-f text-xl" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map -->
+                <div class="bg-gray-100 rounded-2xl overflow-hidden h-full min-h-[400px]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.2948!2d-38.4895!3d-3.7412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c747f5c5c5c5c5c%3A0x5c5c5c5c5c5c5c5c!2sR.%20Valdet%C3%A1rio%20Mota%2C%20789%20-%20Papicu%2C%20Fortaleza%20-%20CE%2C%2060175-742!5e0!3m2!1spt-BR!2sbr!4v1234567890" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; min-height: 400px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Final - Formulário para Orçamento -->
+    <section id="cta-final" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto">
+                <div class="text-center mb-12">
+                    <span class="inline-block bg-wood-dark/10 text-wood-dark px-4 py-2 rounded-full text-sm font-semibold mb-4">Orçamento Rápido</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Solicite seu Orçamento
+                    </h2>
+                    <p class="text-gray-600 text-lg">
+                        Preencha o formulário e você será direcionado ao WhatsApp para finalizar seu pedido com nossa equipe.
+                    </p>
+                </div>
+                
+                <form id="cta-final-form" class="bg-white rounded-2xl shadow-xl p-8 md:p-10 space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="cta-nome" class="block text-sm font-semibold text-gray-700 mb-2">Nome completo *</label>
+                            <input type="text" id="cta-nome" name="nome" required 
+                                   class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-wood-dark focus:ring-2 focus:ring-wood-dark/20 outline-none transition"
+                                   placeholder="Seu nome">
+                        </div>
+                        <div>
+                            <label for="cta-telefone" class="block text-sm font-semibold text-gray-700 mb-2">WhatsApp / Telefone *</label>
+                            <input type="tel" id="cta-telefone" name="telefone" required 
+                                   class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-wood-dark focus:ring-2 focus:ring-wood-dark/20 outline-none transition"
+                                   placeholder="(85) 99999-9999">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="cta-email" class="block text-sm font-semibold text-gray-700 mb-2">E-mail</label>
+                        <input type="email" id="cta-email" name="email" 
+                               class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-wood-dark focus:ring-2 focus:ring-wood-dark/20 outline-none transition"
+                               placeholder="seu@email.com">
+                    </div>
+                    
+                    <div>
+                        <label for="cta-projeto" class="block text-sm font-semibold text-gray-700 mb-2">Tipo de projeto *</label>
+                        <select id="cta-projeto" name="projeto" required 
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-wood-dark focus:ring-2 focus:ring-wood-dark/20 outline-none transition bg-white">
+                            <option value="">Selecione o que você precisa</option>
+                            <option value="Cozinha planejada">Cozinha planejada</option>
+                            <option value="Guarda-roupa / closet">Guarda-roupa / closet</option>
+                            <option value="Rack / painel">Rack / painel</option>
+                            <option value="Mesa">Mesa</option>
+                            <option value="Home office">Home office</option>
+                            <option value="Banheiro planejado">Banheiro planejado</option>
+                            <option value="Móveis sob medida (outro)">Móveis sob medida (outro)</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="cta-mensagem" class="block text-sm font-semibold text-gray-700 mb-2">Detalhes do projeto ou mensagem *</label>
+                        <textarea id="cta-mensagem" name="mensagem" rows="4" required 
+                                  class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-wood-dark focus:ring-2 focus:ring-wood-dark/20 outline-none transition resize-none"
+                                  placeholder="Conte-nos sobre seu projeto: medidas, estilo desejado, prazo, etc."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-green-500 hover:bg-green-600 text-white py-4 px-6 rounded-xl font-bold text-lg transition shadow-lg hover:shadow-xl flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        Enviar e ir para o WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="images/Logo-JC.jpg" alt="JC Móveis" class="h-10 w-auto object-contain rounded-lg">
+                        <div>
+                            <h3 class="font-serif text-xl font-bold">JC Móveis</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Realizando sonhos com móveis projetados de qualidade e durabilidade incrível desde 2009.
+                    </p>
+                    <div class="flex items-center gap-2 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span class="text-white text-sm ml-2">25 avaliações no Google</span>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition">Início</a></li>
+                        <li><a href="#produtos" class="text-gray-400 hover:text-white transition">Produtos</a></li>
+                        <li><a href="#beneficios" class="text-gray-400 hover:text-white transition">Benefícios</a></li>
+                        <li><a href="#depoimentos" class="text-gray-400 hover:text-white transition">Depoimentos</a></li>
+                        <li><a href="#contato" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Products -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Produtos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#produtos" class="text-gray-400 hover:text-white transition">Cozinhas Planejadas</a></li>
+                        <li><a href="#produtos" class="text-gray-400 hover:text-white transition">Guarda-Roupas</a></li>
+                        <li><a href="#produtos" class="text-gray-400 hover:text-white transition">Racks e Painéis</a></li>
+                        <li><a href="#produtos" class="text-gray-400 hover:text-white transition">Home Office</a></li>
+                        <li><a href="#produtos" class="text-gray-400 hover:text-white transition">Banheiros</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Contato</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-map-marker-alt text-wood-light"></i>
+                            R. Valdetário Mota, 789 - Papicu
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-phone text-wood-light"></i>
+                            (85) 99913-5829
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-clock text-wood-light"></i>
+                            Seg-Sex: 8h às 17h30
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">
+                    © 2025 JC Móveis. Todos os direitos reservados.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://instagram.com/moveisjc" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition" aria-label="Instagram">
+                        <i class="fab fa-instagram text-xl" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://facebook.com/jcmoveis" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition" aria-label="Facebook">
+                        <i class="fab fa-facebook-f text-xl" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://wa.me/5585999135829" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5585999135829?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." 
+       target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:shadow-green-500/50 transition-all duration-300 transform hover:scale-110 z-50 animate-pulse-slow" aria-label="Falar no WhatsApp">
+        <i class="fab fa-whatsapp text-3xl" aria-hidden="true"></i>
+    </a>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
